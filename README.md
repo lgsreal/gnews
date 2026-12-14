@@ -24,6 +24,10 @@ O projeto inclui um cliente HTML simples para testar a API localmente.
 2.  **Cliente HTML**: Abra o arquivo [extras/news-site.html](extras/news-site.html) em seu navegador. A "API Key" de teste já está configurada (`test-api-key`).
 3.  **Swagger UI**: Alternativamente, acesse `http://localhost:8080/swagger-ui.html` para explorar e testar a API.
 
+## 🌐 Demo publicada
+
+O cliente web está publicado no [GitHub Pages](https://lgsreal.github.io/gnews/) e consome a API hospedada no Render.
+
 ## � Endpoints Principais
 
 A API reproduz as seguintes rotas da GNews (V4):
