@@ -3,7 +3,7 @@ spring:
     name: gnews-mock-api
 
 server:
-  port: 8080
+  port: ${PORT:8080}
 
 gnews:
   api-key: "test-api-key"
